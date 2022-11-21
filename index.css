@@ -1,28 +1,167 @@
 body {
-    margin: 1vw
+    margin: 1vw;
+    background-color: #3f4044;
+    margin-bottom: 0;
+    color: white;
+    
 }
 
 nav {
-    
-
-    /* position: absolute; */
-    
     display: flex;
-    gap: 0 0.5%;
+    gap: 0.1%;
     justify-content: flex-start;
     align-items: center;
-    border-radius: 3vw;
     font-family: "inter";
     color: white;
     width: 95%;
-    /* margin-left: auto;
-    margin-right: auto; */
 }
 
 #logo {
     margin-left: 1%;
 }
 
+#links {
+ margin-left: auto;
+ margin-right: 2%;
+ font-family: "inter";
+}
+
 #nav-block {
     background-color: #6875A0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 95%;
+    border-radius: 3vw;
+}
+
+#hamburger {
+    margin-left: auto;
+}
+
+.cookie-container {
+    position: relative;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    background: #2f3640;
+    color: #f5f6fa;
+    padding: 0 32px;
+    box-shadow: 0 -2px 16px rgba(47, 54, 64, 0.39);
+  
+    transition: 400ms;
+  }
+  
+  .cookie-container {
+    bottom: 0;
+  }
+  
+  .cookie-container a {
+    color: #f5f6fa;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+  
+  .cookie-btn {
+    background: #e84118;
+    border: 0;
+    color: #f5f6fa;
+    padding: 12px 48px;
+    font-size: 18px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  footer {
+    margin-bottom: auto;
+  }
+
+  * {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
 }
